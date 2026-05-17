@@ -34,7 +34,6 @@ A fully offline, **text-based fantasy RPG** for Android, focused on rich storyte
 ## Project Structure
 
 ```bash
-app/
 ./offlinerpgfantasy/
 ├── data/
 │   ├── local/           # Room DAOs, DataStore
