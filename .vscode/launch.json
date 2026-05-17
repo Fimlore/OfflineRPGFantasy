@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter: Launch module (when created)",
+      "request": "launch",
+      "type": "dart",
+      "program": "flutter_module/lib/main.dart",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

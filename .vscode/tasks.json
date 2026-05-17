@@ -1,0 +1,48 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Gradle: assembleDebug",
+      "type": "shell",
+      "command": "JAVA_HOME=$(/usr/libexec/java_home -v 21) ./gradlew :app:assembleDebug",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "build",
+      "problemMatcher": ["$gradle"]
+    },
+    {
+      "label": "Gradle: installDebug",
+      "type": "shell",
+      "command": "JAVA_HOME=$(/usr/libexec/java_home -v 21) ./gradlew :app:installDebug",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": ["$gradle"]
+    },
+    {
+      "label": "Flutter: create module (optional)",
+      "type": "shell",
+      "command": "flutter create --template module flutter_module",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "OfflineRPGFantasy: run app on emulator",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "scripts/run_android_emulator_and_app.sh"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gradle"]
+    }
+  ]
+}

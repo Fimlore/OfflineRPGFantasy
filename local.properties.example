@@ -1,0 +1,4 @@
+# Copy to local.properties and adjust sdk.dir if needed.
+# Example macOS SDK location used in your other projects:
+# sdk.dir=/opt/homebrew/share/android-commandlinetools
+sdk.dir=/path/to/your/android/sdk
